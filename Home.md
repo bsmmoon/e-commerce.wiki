@@ -1,3 +1,3 @@
 Welcome to the e-commerce wiki!
 
-[References]
+[[References]]
