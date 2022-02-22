@@ -1,3 +1,4 @@
 - https://hub.docker.com/_/ruby/
 - https://guides.rubyonrails.org/api_app.html
 - https://circleci.com/docs/2.0/language-ruby/
+- https://stackoverflow.com/questions/17507416/rspec-doesnt-see-my-model-class-uninitialized-constant-error
